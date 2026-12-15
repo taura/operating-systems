@@ -13,7 +13,7 @@ md_files += os08_addr
 md_files += os09_vm
 md_files += os10_cache
 md_files += os11_prefetch
-# md_files += os12_mmap
+md_files += os12_mmap
 # md_files += os13_mmap_app
 # md_files += os14_shell
 # md_files += os15_signal
@@ -25,6 +25,7 @@ aux_files += $(wildcard nb/source/os01_install_linux/img/*.png)
 aux_files += $(wildcard nb/source/os09_vm/*.py)
 aux_files += nb/source/os10_cache/read_file_vis.py
 aux_files += os11_prefetch/read_file_vis.py
+aux_files += os12_mmap/read_mmap_vis.py
 aux_files += $(wildcard nb/source/*/*.chat)
 aux_files += $(wildcard nb/source/*/AGENTS.md)
 
