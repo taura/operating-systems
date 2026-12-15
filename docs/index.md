@@ -8,6 +8,14 @@
 * 新しいものが上
 * お知らせなど随時掲載しますので， ちょくちょく「再読み込み」してください 
 
+* <font color=blue>(投稿日: 2026/12/15)</font> 12/16予定
+  1. [ファイルシステム](slides/06_file_system.pdf)
+  1. Jupyter `os10_cache`
+  1. [ファイルシステム](slides/06_file_system.pdf)
+  1. Jupyter `os10_prefetch`
+  
+そしてまたしてもすいませんが, 本日も少し早め(09:45)に終わらせてもらうかも
+
 * <font color=blue>(投稿日: 2026/12/09)</font> 12/09予定
   1. [メモリ管理 (仮想記憶)](slides/05_memory.pdf)
   1. Jupyter `os09_vm`
