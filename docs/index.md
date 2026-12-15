@@ -10,11 +10,9 @@
 
 * <font color=blue>(投稿日: 2026/12/15)</font> 12/16予定
   1. [ファイルシステム](slides/06_file_system.pdf)
-  1. Jupyter `os10_cache`
-  1. [ファイルシステム](slides/06_file_system.pdf)
-  1. Jupyter `os10_prefetch`
+  1. Jupyter `os10_cache`, `os10_prefetch`
   
-そしてまたしてもすいませんが, 本日も少し早め(09:45)に終わらせてもらうかも
+そしてまたしてもすいませんが, 本日も少し早め(09:30)に終わらせていただきます
 
 * <font color=blue>(投稿日: 2026/12/09)</font> 12/09予定
   1. [メモリ管理 (仮想記憶)](slides/05_memory.pdf)
