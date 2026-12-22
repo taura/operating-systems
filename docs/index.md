@@ -10,6 +10,11 @@
 
 * <font color=blue>(投稿日: 2026/12/15)</font> 12/16予定
   1. [ファイルシステム](slides/06_file_system.pdf)
+  1. Jupyter `os13_mmap_app` (提出課題)
+  1. [ファイルディスクリプタと擬似ファイル](slides/07_everything_is_file.pdf)
+  
+* <font color=blue>(投稿日: 2026/12/15)</font> 12/16予定
+  1. [ファイルシステム](slides/06_file_system.pdf)
   1. 本日は60分ほど説明をして, 早め(9:30)に終わらせていただきます. 9:30以降に以下に取り組んで下さい. m(_ _)m
   1. Jupyter `os10_cache`, `os11_prefetch`, `os12_mmap`
   
