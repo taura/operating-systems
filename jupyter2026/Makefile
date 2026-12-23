@@ -22,6 +22,7 @@ md_files += os14_shell
 aux_files := 
 aux_files += $(wildcard nb/source/os00_intro/img/*.png)
 aux_files += $(wildcard nb/source/os01_install_linux/img/*.png)
+aux_files += nb/source/os07_atomic/lock_vis.py
 aux_files += $(wildcard nb/source/os09_vm/*.py)
 aux_files += nb/source/os10_cache/read_file_vis.py
 aux_files += os11_prefetch/read_file_vis.py
