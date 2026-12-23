@@ -8,6 +8,9 @@
 * 新しいものが上
 * お知らせなど随時掲載しますので， ちょくちょく「再読み込み」してください 
 
+* <font color=blue>(投稿日: 2026/12/23)</font>
+  * 時機を逸したアナウンスになりますが、`os07_atomic` の notebook で `lock_vis.py` という、可視化用のプログラムを配布しそこねておりました。含まれたものを再配布しています。[Jupyter環境の使い方](https://taura.github.io/operating-systems/html/jupyter_ja.html) のページにある、"5. 課題をfetchし直して始めからやり直したい..." の節の要領で再取得して下さい
+
 * <font color=blue>(投稿日: 2026/12/23)</font> 12/23予定
   1. [ファイルシステム](slides/06_file_system.pdf)
   1. Jupyter `os13_mmap_app` (提出課題)
